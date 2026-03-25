@@ -56,7 +56,6 @@ Para cada produto, o sistema deve:
 
 ## 🏗️ Estrutura do Projeto
 
-Estrutura simples 
 ```
 ControleDeProdutos
 │
